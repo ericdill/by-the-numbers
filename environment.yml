@@ -1,10 +1,11 @@
-name: env
+name: by-the-numbers-env
 channels:
   - conda-forge
 dependencies:
-  - python=3.8
+  - python
   - dask
   - git
+  - gitpython
   - github3.py
   - hvplot
   - jupyter
@@ -27,3 +28,4 @@ dependencies:
   - s3fs>=0.3
   - simdjson
   - pysimdjson
+  - ipykernel
